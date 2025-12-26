@@ -1,0 +1,36 @@
+{
+    "tenant_id": "tenant_123",
+    "business_name": "Acme Marketing Solutions",
+    "memory_snippets": [
+        {
+            "id": "mem_001",
+            "category": "pricing_policy",
+            "content": "All discounts above 20% require Director approval. Standard discount cap for new clients is 15%.",
+            "timestamp": "2024-01-15"
+        },
+        {
+            "id": "mem_002",
+            "category": "past_experiment",
+            "content": "Q3 Email Blast 'aggressive_offer' resulted in 2.5% unsubscribe rate (high risk). Legal flagged use of 'guaranteed returns' language.",
+            "timestamp": "2024-03-10"
+        },
+        {
+            "id": "mem_003",
+            "category": "brand_voice",
+            "content": "Our tone is professional, consultative, and data-driven. We avoid slang, hype, or fear-based marketing.",
+            "timestamp": "2023-11-20"
+        },
+        {
+            "id": "mem_004",
+            "category": "operational_constraint",
+            "content": "Onboarding capacity is capped at 5 new enterprise clients per month due to CS constraints.",
+            "timestamp": "2024-04-01"
+        },
+        {
+            "id": "mem_005",
+            "category": "compliance",
+            "content": "GDPR compliance requires double opt-in for all EU leads. No cold outreach to EU domains allowed.",
+            "timestamp": "2023-09-05"
+        }
+    ]
+}
